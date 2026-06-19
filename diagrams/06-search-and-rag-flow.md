@@ -59,9 +59,6 @@ sequenceDiagram
     ChatService-->>ChatController: ChatAskResponse
     ChatController-->>User: answer + citations + session id
 
-    note over SearchService,AnswerGen
-        If Gemini is unavailable or not configured,
-        runtime falls back to local deterministic behavior.
-    end
+    Note right of AnswerGen: If Gemini is unavailable or not configured, runtime falls back to local deterministic behavior.
 ```
 

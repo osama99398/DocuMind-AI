@@ -1,0 +1,12 @@
+package org.dev.documindai.audit;
+
+public enum AuditEventType {
+    DOCUMENT_UPLOADED,
+    DOCUMENT_REINDEXED,
+    DOCUMENT_DELETED,
+    SEARCH_EXECUTED,
+    CHAT_QUESTION_ASKED,
+    CONNECTOR_SYNC_REQUESTED,
+    CONNECTOR_SYNC_COMPLETED
+}
+

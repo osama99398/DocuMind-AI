@@ -46,11 +46,7 @@ flowchart TD
     Extract --> Chunk[Chunk Text]
     Chunk --> Embed[Generate Embeddings]
     Embed --> Persist[Persist Chunks + Mark Indexed]
-
-    note right of Embed
-        Default runtime: Gemini `text-embedding-004`
-        Fallback: local hashing embeddings
-    end
+    Embed -.-> EmbedInfo["Default runtime: Gemini text-embedding-004<br/>Fallback: local hashing embeddings"]
     Persist --> Done[Success]
 
     Extract -->|failure| Fail[Mark Document Failed]

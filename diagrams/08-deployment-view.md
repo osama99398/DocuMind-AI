@@ -29,7 +29,7 @@ flowchart LR
     subgraph App Container
         Jar[Spring Boot fat jar]
         Profile[prod profile]
-        Storage[/app/data/uploads]
+        Storage[/app/data/uploads/]
     end
 
     Gemini[(Google Gemini API)]
